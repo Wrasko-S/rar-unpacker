@@ -1,0 +1,17 @@
+{
+  "roots": [],
+  "sevenzip": "",
+  "destination": "same",
+  "check_sfv": true,
+  "after_success": "keep",
+  "exclude_dirs": [
+    "#recycle",
+    "#snapshot",
+    "@eaDir",
+    "@Recycle",
+    "@Recently-Snapshot",
+    "$RECYCLE.BIN",
+    "System Volume Information",
+    "_rar_done"
+  ]
+}
